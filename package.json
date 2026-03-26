@@ -1,0 +1,15 @@
+{
+  "name": "gaokao-quiz",
+  "version": "1.0.0",
+  "description": "高考专业性格测评系统",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.1"
+  },
+  "license": "MIT"
+}
